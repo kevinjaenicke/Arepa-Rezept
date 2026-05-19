@@ -29,8 +29,8 @@ p {
 
 .rechner {
   display: flex;
-  gap: 10px;
-  margin-bottom: 20px;
+  flex-direction: column;
+  gap: 12px;
 }
 
 input {
