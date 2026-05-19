@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arepa Rechner</title>
+  <link rel="stylesheet" href="./src/css/styles.css" />
+</head>
+<body>
+
+  <main class="container">
+    <h1>Arepa Rezept</h1>
+
+    <p>Wie viele Arepas möchtest du machen?</p>
+
+    <div class="rechner">
+      <input 
+        type="number" 
+        id="arepaInput" 
+        min="1" 
+        placeholder="z. B. 8"
+      />
+
+      <button id="berechnenBtn">Berechnen</button>
+    </div>
+
+    <pre id="ergebnis"></pre>
+  </main>
+
+  <script src="./src/js/main.js"></script>
+</body>
+</html>
